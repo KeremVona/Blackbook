@@ -1,0 +1,13 @@
+{
+  "name": "blackbook",
+  "version": "1.0.0",
+  "description": "Virtual Graffiti Studio & Coach",
+  "main": "src/app.js",
+  "scripts": {
+    "deploy": "gh-pages -d ."
+  },
+  "homepage": "https://KeremVona.github.io/Blackbook",
+  "devDependencies": {
+    "gh-pages": "^6.1.1"
+  }
+}
